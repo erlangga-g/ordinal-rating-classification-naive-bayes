@@ -172,15 +172,3 @@ The proposed framework is primarily evaluated using **Macro F1-Score**, supporte
 ## Acknowledgments
 
 This project builds upon publicly available datasets and linguistic resources from Kaggle. Sincere thanks to the original authors for making these resources openly available.
-
----
-
-## Citation
-
-Citation information will be added after the undergraduate thesis has been officially completed and published.
-
----
-
-## License
-
-This project is licensed under the MIT License.
