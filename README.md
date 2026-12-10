@@ -17,7 +17,7 @@ This repository contains the final implementation and experimental baseline for 
 ## Thesis Status
 
 - **Status:** Completed (Undergraduate Thesis Defense, Graduation, and Commencement / *Sidang, Lulus & Wisuda* completed).
-- **Role in Research:** Serves as the traditional machine learning baseline compared against an IndoBERT ordinal classification model.
+- **Role in Research:** Final traditional machine learning implementation included in the undergraduate thesis (*skripsi*).
 
 ---
 
