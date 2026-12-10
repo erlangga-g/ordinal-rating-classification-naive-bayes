@@ -1,5 +1,7 @@
 # Ordinal Rating Classification of Indonesian E-Commerce Reviews using Multinomial Naive Bayes
 
+[🇺🇸 English](README.md) | [🇮🇩 Bahasa Indonesia](README.id.md)
+
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![License](https://img.shields.io/badge/License-MIT-orange)
 ![Status](https://img.shields.io/badge/Status-Final%20%2F%20Archived-success)
@@ -15,7 +17,7 @@ This repository contains the final implementation and experimental baseline for 
 ## Thesis Status
 
 - **Status:** Completed (Undergraduate Thesis Defense, Graduation, and Commencement / *Sidang, Lulus & Wisuda* completed).
-- **Role in Research:** Serves as the traditional machine learning benchmark/baseline compared against an IndoBERT ordinal classification model.
+- **Role in Research:** Serves as the traditional machine learning baseline compared against an IndoBERT ordinal classification model.
 
 ---
 
@@ -33,25 +35,26 @@ This repository contains the final implementation and experimental baseline for 
 ## Repository Structure
 
 ```text
-NB_AnalisiSentimen/
+ordinal-rating-classification-naive-bayes/
 ├── app.py
 ├── data/
-│   ├── raw/
+│   └── raw/
 ├── images/
 ├── models/
 ├── notebooks/
 ├── resources/
 ├── requirements.txt
 ├── README.md
+├── README.id.md
 └── LICENSE
 ```
 
-| Directory | Description |
-|-----------|-------------|
-| `app.py` | Streamlit application |
-| `data/` | Dataset |
+| Directory / File | Description |
+|----------------|-------------|
+| `app.py` | Streamlit web application |
+| `data/` | Dataset (`raw/` directory) |
 | `images/` | README figures |
-| `models/` | Trained model |
+| `models/` | Trained model artifacts |
 | `resources/` | Hybrid slang dictionary |
 | `notebooks/` | Main experiment notebook |
 
@@ -60,34 +63,32 @@ NB_AnalisiSentimen/
 ## Installation
 
 ```bash
-git clone https://github.com/erlangga-g/ordinal-rating-classification-naive-bayes.git
+git clone [https://github.com/erlangga-g/ordinal-rating-classification-naive-bayes.git](https://github.com/erlangga-g/ordinal-rating-classification-naive-bayes.git)
 cd ordinal-rating-classification-naive-bayes
 ```
 
-Create an isolated Python environment.
-
-Example using Miniconda:
+Create an isolated Python environment and install dependencies using `uv`:
 
 ```bash
-conda create -n rating-classification python=3.11
-conda activate rating-classification
+uv venv --python 3.11
+uv pip install -r requirements.txt
 ```
 
-Install dependencies.
+Run the Streamlit app locally:
 
 ```bash
-pip install -r requirements.txt
+uv run streamlit run app.py
 ```
 
-Launch Jupyter.
+Or launch Jupyter Lab to inspect the experiments:
 
 ```bash
-jupyter lab
+uv run jupyter lab
 ```
 
-Open
+Open:
 
-```
+```text
 notebooks/ordinal_rating_classification.ipynb
 ```
 
@@ -126,26 +127,26 @@ Evaluation
 ### Streamlit Prediction
 
 <p align="center">
-<img src="images/hasil1-streamlit.png" width="900">
+    <img src="images/hasil1-streamlit.png" width="900" alt="Streamlit Prediction Example 1">
 </p>
 
 <p align="center">
-<img src="images/hasil2-streamlit.png" width="900">
+    <img src="images/hasil2-streamlit.png" width="900" alt="Streamlit Prediction Example 2">
 </p>
 
 ### Confusion Matrix
 
 <p align="center">
-<img src="images/confusion_matrix_comparison_final.png" width="650">
+    <img src="images/confusion_matrix_comparison_final.png" width="650" alt="Confusion Matrix Comparison">
 </p>
 
 ### Ablation Study
 
 <p align="center">
-<img src="images/ablation_study_5_scenarios.png" width="700">
+    <img src="images/ablation_study_5_scenarios.png" width="700" alt="Ablation Study across 5 Scenarios">
 </p>
 
-The proposed framework is primarily evaluated using **Macro F1-Score**, supported by Accuracy, Precision, Recall, Confusion Matrix, and Stratified 10-Fold Cross Validation.
+The pipeline is evaluated primarily using **Macro F1-Score**, supported by Accuracy, Precision, Recall, Confusion Matrix, and Stratified 10-Fold Cross Validation.
 
 ---
 
