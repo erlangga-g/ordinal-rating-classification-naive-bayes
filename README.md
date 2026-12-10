@@ -2,14 +2,20 @@
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![License](https://img.shields.io/badge/License-MIT-orange)
+![Status](https://img.shields.io/badge/Status-Final%20%2F%20Archived-success)
 
 **Live Demo:** https://ordinal-rating-classification-naive-bayes.streamlit.app/
 
-This repository contains the implementation of an undergraduate thesis on **ordinal rating classification (1–5 stars)** for Indonesian e-commerce reviews using **Multinomial Naive Bayes**. The proposed framework combines comprehensive NLP preprocessing, TF-IDF with n-gram features, SMOTE resampling, and hyperparameter optimization to improve classification performance on imbalanced data.
+This repository contains the final implementation and experimental baseline for an undergraduate thesis (*skripsi*) on **ordinal rating classification (1–5 stars)** for Indonesian e-commerce reviews using **Multinomial Naive Bayes**. The pipeline combines text preprocessing, TF-IDF with n-gram features, SMOTE resampling, and hyperparameter tuning to evaluate classification performance on imbalanced rating data, paired with an interactive Streamlit web application.
 
 <p align="center">
     <img src="images/streamlit-home.png" width="900" alt="Streamlit Home">
 </p>
+
+## Thesis Status
+
+- **Status:** Completed (Undergraduate Thesis Defense, Graduation, and Commencement / *Sidang, Lulus & Wisuda* completed).
+- **Role in Research:** Serves as the traditional machine learning benchmark/baseline compared against an IndoBERT ordinal classification model.
 
 ---
 
